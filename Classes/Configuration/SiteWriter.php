@@ -21,7 +21,7 @@ use Code711\SiteConfigurationEvents\Events\AfterSiteConfigurationWriteEvent;
 use Code711\SiteConfigurationEvents\Events\AfterSiteSettingsConfigurationWriteEvent;
 use TYPO3\CMS\Core\Configuration\Exception\SiteConfigurationWriteException;
 
-class SiteWriter extends \TYPO3\CMS\Core\Configuration\SiteWriter
+readonly class SiteWriter extends \TYPO3\CMS\Core\Configuration\SiteWriter
 {
     public function writeSettings(string $siteIdentifier, array $settings): void
     {

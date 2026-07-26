@@ -4,7 +4,7 @@
   "type": "typo3-cms-extension",
   "config": {
 	  "platform": {
-		  "php": "8.3.3"
+		  "php": "8.4.3"
 	  },
 	  "allow-plugins": {
 		  "typo3/cms-composer-installers": true,
@@ -14,15 +14,14 @@
   },
 	"require": {
 	  "php": "^8.2",
-	  "typo3/cms-core": "^13.0"
+	  "typo3/cms-core": "^14.0"
 	},
 	"require-dev": {
-	  "typo3/cms-backend": "^13.0",
-	  "typo3/cms-frontend": "^13.0",
-	  "typo3/cms-tstemplate": "^13.0",
-	  "typo3/cms-install": "^13.0",
+	  "typo3/cms-backend": "^14.0",
+	  "typo3/cms-frontend": "^14.0",
+	  "typo3/cms-install": "^14.0",
 	  "saschaegerer/phpstan-typo3": "*",
-	  "typo3/cms-lowlevel": "^13.0",
+	  "typo3/cms-lowlevel": "^14.0",
 	  "typo3/coding-standards": "*"
 	},
 	"license": "MIT",
