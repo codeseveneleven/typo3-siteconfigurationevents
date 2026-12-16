@@ -23,9 +23,9 @@ use TYPO3\CMS\Core\Configuration\Exception\SiteConfigurationWriteException;
 
 class SiteWriter extends \TYPO3\CMS\Core\Configuration\SiteWriter
 {
-    public function writeSettings(string $siteIdentifier, array $settings): void
+    public function writeSettings(string $siteIdentifier, array $settings, bool $protectPlaceholders = false): void
     {
-        parent::writeSettings($siteIdentifier, $settings);
+        parent::writeSettings($siteIdentifier, $settings, $protectPlaceholders);
         $this->eventDispatcher->dispatch(new AfterSiteSettingsConfigurationWriteEvent(
             $siteIdentifier,
             $settings
